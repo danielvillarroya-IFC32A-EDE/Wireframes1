@@ -29,8 +29,8 @@ header{
 }
 
 #header-logo{
-	height: 2%;
-	width: 6 %;
+	height: 33px;
+	width: 33px;
 }
 
 header a{
@@ -391,14 +391,15 @@ a{
 
 #about-author img{
 	border: solid 10px white;
-	margin-left: 20px;
-	height: 43%;
-	width: 35%;
+	margin-left: 15px;
+	height: 150px;
+	width: 150px;
 	object-fit: cover;
 	border-radius: 1000px;
 }
 
 #about-author div{
+	margin-left: 10px;
 	margin-right: 20px;
 	width: 50%;
 }
@@ -432,7 +433,7 @@ a{
 
 #footer-nav div nav a{
 	margin-left: 5px;
-	font-size: 0.7em;
+	font-size: 0.7rem;
 }
 
 #sites{
